@@ -7,10 +7,3 @@ You can experiment with the demo site below. <br>
 Here is an introduction video to bigpicture-light.
 <br>
 [youtube](https://www.youtube.com/watch?v=Tn8WEewwzwc&t=9s)
-<object width="425" height="350">
-  <param name="movie" value="https://www.youtube.com/watch?v=Tn8WEewwzwc&t=9s" />
-  <param name="wmode" value="transparent" />
-  <embed src="https://www.youtube.com/watch?v=Tn8WEewwzwc&t=9s"
-         type="application/x-shockwave-flash"
-         wmode="transparent" width="425" height="350" />
-</object>
