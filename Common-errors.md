@@ -1,1 +1,1 @@
-When the bug occurs, please send the log to us
+When the bug occurs, please send the log to us.
