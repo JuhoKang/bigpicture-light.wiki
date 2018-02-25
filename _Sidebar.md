@@ -1,5 +1,7 @@
 **General**
 * [Home](https://github.com/JuhoKang/bigpicture-light/wiki)
+* [Video]
+* [Demo](http://www.endlesscreation.kr)
 
 **Installation**
 * [Node.js](https://nodejs.org/ko/)
