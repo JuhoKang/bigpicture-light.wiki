@@ -12,6 +12,11 @@
 
 **Problem Solving**
 * [Common Errors](https://github.com/JuhoKang/bigpicture-light/wiki/common-errors)
+    * [Internet Explorer](https://github.com/JuhoKang/bigpicture-light/wiki/ie)
+    * [Microsoft Edge](https://github.com/JuhoKang/bigpicture-light/wiki/edge)
+    * [Mozilla Firefox](https://github.com/JuhoKang/bigpicture-light/wiki/firefox)
+    * [Google Chrome](https://github.com/JuhoKang/bigpicture-light/wiki/chrome)
+    * [Naver Whale](https://github.com/JuhoKang/bigpicture-light/wiki/whale)
 
 **Configuration**
 * [General](https://github.com/JuhoKang/bigpicture-light/wiki/configuration)
