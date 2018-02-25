@@ -12,7 +12,7 @@
 
 **Problem Solving**
 * [Common Errors](https://github.com/JuhoKang/bigpicture-light/wiki/common-errors)
-* Web Browser
+* Tested browser
     * [Internet Explorer](https://github.com/JuhoKang/bigpicture-light/wiki/Internet-Explorer)
     * [Microsoft Edge](https://github.com/JuhoKang/bigpicture-light/wiki/Microsoft-Edge)
     * [Mozilla Firefox](https://github.com/JuhoKang/bigpicture-light/wiki/Mozilla-Firefox)
