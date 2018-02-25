@@ -1,0 +1,2 @@
+* Home
+* SVG vs Bitmap
