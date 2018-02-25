@@ -1,12 +1,12 @@
 Bigpicture-light is application based on node.js and mongodb. <br>
 therefore, before running the web server, mongodb must be running and you must run the server through node.js. <br>
 
-**Build Requirements**
+### Build Requirements
 
     node 6.11.3+
     ubuntu 14.04 LTS+
 
-**Third Party Libraries**
+### Third Party Libraries
 
     "animate.css": "^3.5.2",
     "async": "^2.5.0",
