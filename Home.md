@@ -1,9 +1,9 @@
 Welcome to the bigpicture-light wiki! <br>
 bigpicture-light is a Web-Based Large-Scale Drawing & Communication Application.
-## Overview
+### Overview
 ![intro](https://github.com/JuhoKang/bigpicture-light/blob/master/bpimage1.png)
 
-## Supported browsers
+### Supported browsers
 <table>
   <tr>
     <td>Internet Explorer</td>
