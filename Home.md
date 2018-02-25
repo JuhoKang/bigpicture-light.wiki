@@ -9,3 +9,4 @@ A very large space is provided so that a large number of people can connect and 
 we uses SVG data to display images that are same in the zoom-in state. <br>
 the comparison between svg data and bitmap can be checked from the following. 
 <br>
+[SVG vs Bitmap](https://github.com/JuhoKang/bigpicture-light/wiki/SVG-vs-Bitmap)
