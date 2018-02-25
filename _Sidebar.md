@@ -8,6 +8,8 @@
 * [zlib1g-dev](https://github.com/JuhoKang/bigpicture-light/wiki/zlib1g-dev)
 * [npm](https://github.com/JuhoKang/bigpicture-light/wiki/npm)
 
+**Problem Solving**
+* [Common Errors](https://github.com/JuhoKang/bigpicture-light/wiki/common-errors)
+
 **Configuration**
-*
-*
+* [General](https://github.com/JuhoKang/bigpicture-light/wiki/configuration)
