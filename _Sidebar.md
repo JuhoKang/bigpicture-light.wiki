@@ -13,3 +13,5 @@
 
 **Configuration**
 * [General](https://github.com/JuhoKang/bigpicture-light/wiki/configuration)
+* [Canvas](https://github.com/JuhoKang/bigpicture-light/wiki/canvas)
+* [Chat](https://github.com/JuhoKang/bigpicture-light/wiki/chat)
