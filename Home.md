@@ -9,7 +9,7 @@ bigpicture-light is a Web-Based Large-Scale Drawing & Communication Application.
     <td>Internet Explorer</td>
     <td>Microsoft Edge</td>
     <td>Mozilla Firefox</td>
-    <td>Chrome</td>
+    <td>Google Chrome</td>
     <td>Naver Whale</td>
   </tr>
   <tr align="center">
